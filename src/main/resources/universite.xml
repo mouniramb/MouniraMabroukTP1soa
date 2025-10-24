@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<universite>
+    <departement nom="Informatique">
+        <enseignant id="E001">
+            <nom>Maram</nom>
+            <prenom>Ali</prenom>
+            <specialite>IA</specialite>
+        </enseignant>
+        <cours code="CS101">
+            <titre>Introduction à la programmation</titre>
+            <etudiant id="S001">
+                <nom>Zahir</nom>
+                <prenom>Paulver</prenom>
+            </etudiant>
+            <etudiant id="S002">
+                <nom>Adam</nom>
+                <prenom>Claire</prenom>
+            </etudiant>
+        </cours>
+    </departement>
+
+    <departement nom="Mathématiques">
+        <enseignant id="E002">
+            <nom>Ali</nom>
+            <prenom>Ahmad</prenom>
+            <specialite>Algèbre</specialite>
+        </enseignant>
+        <cours code="MATH101">
+            <titre>Calcul différentiel</titre>
+        </cours>
+    </departement>
+</universite>
